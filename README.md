@@ -1,8 +1,8 @@
 # Kitchen Black Opium — Inspired-By DIY Perfume Recipe
 
 [![make.fun bounty](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
-[![make.fun rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/rank.svg?repo=pamahorl99/makefun-kitchen-perfume-20261220)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
-[![make.fun reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/reward.svg?repo=pamahorl99/makefun-kitchen-perfume-20261220)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/pamahorl99/makefun-kitchen-perfume-20261220/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/pamahorl99/makefun-kitchen-perfume-20261220/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
 
 A beginner DIY perfume recipe inspired by the publicly known notes of
 Black Opium: black coffee, vanilla, jasmine, orange blossom, pear,
